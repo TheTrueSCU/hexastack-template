@@ -15,12 +15,13 @@ repos:
         exclude: ^(\.venv|docs|_build)/
 
   - repo: https://github.com/TheTrueSCU/hexaqual
-    rev: v0.9.6
+    rev: v0.14.0
     hooks:
       - id: hexaqual-sanity
         args: [--skip-diagrams]
       - id: hexaqual-architecture
       - id: hexaqual-agents
+      - id: hexaqual-workflows
       - id: hexaqual-commit-msg
         stages: [commit-msg]
       - id: hexaqual-pre-push
