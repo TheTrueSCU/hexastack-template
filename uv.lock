@@ -1087,16 +1087,16 @@ wheels = [
 
 [[package]]
 name = "hexastack"
-version = "0.13.0"
+version = "0.14.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "hexastack-core" },
     { name = "hexastack-cqrs" },
     { name = "hexastack-logging" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/b7/87/564d17b0f153be4f89b52135676dedfd42c88adf5b28d54bb431d0d9be05/hexastack-0.13.0.tar.gz", hash = "sha256:4563b3d14f45f72a4ec9ba691c7a2b50c5be9c0febc3c3646e2e7310af0c746e", size = 49405, upload-time = "2026-11-28T15:07:46.007Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/60/c0/7e4f5b2a722d75c05496e79b313b9ae2d1bfe0e7c65aa184ac432746a5ad/hexastack-0.14.2.tar.gz", hash = "sha256:014b4efef98b6ad11ff32ab9ac80b3508ec0ff23dfc282df3d988f9fe33097cb", size = 49402, upload-time = "2026-12-15T20:34:55.385Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/df/f8/c22625fb884ed0d0fd49c435ea852917c06a56a743f413eb076acedcfb7e/hexastack-0.13.0-py3-none-any.whl", hash = "sha256:4636147485d9a3a18809ab28430b4e87fd3f398f16957981d61efa988636301a", size = 67734, upload-time = "2026-11-28T15:07:30.438Z" },
+    { url = "https://files.pythonhosted.org/packages/6f/7b/63b3ea2ee48120abc9a6e72c374821de29b86f45a7a7333d54763c82e86a/hexastack-0.14.2-py3-none-any.whl", hash = "sha256:311228d48030b75feafd59fde4d0e25b924e1e970508f9e3b9ab80f657cbc4fa", size = 67735, upload-time = "2026-12-15T20:34:36.237Z" },
 ]
 
 [package.optional-dependencies]
@@ -1154,29 +1154,29 @@ wheels = [
 
 [[package]]
 name = "hexastack-core"
-version = "0.13.0"
+version = "0.14.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "pydantic" },
     { name = "rodi" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/35/12/473c08f08307f324f93df4fafd453c69b8270c7aec1a0c4af095e0ca8a2e/hexastack_core-0.13.0.tar.gz", hash = "sha256:d43cf384e137ff7a54401ddc7ca97255fbd1f91699a3d632c06ee6a7a1989436", size = 89052, upload-time = "2026-11-28T15:07:48.626Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/71/93/adbee885f15bcc804051d25a0235990b9557fba3fb090c741108f18916b7/hexastack_core-0.14.2.tar.gz", hash = "sha256:fdb854ce0fe6663eeb857c09ee2542030fcdb1bd71b789aca16d62a583caf17d", size = 89086, upload-time = "2026-12-15T20:34:58.487Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/3a/3b/296cf6d172b354c301fa605f6b2530fc5af23f00a990eaddba2df9854f76/hexastack_core-0.13.0-py3-none-any.whl", hash = "sha256:44fdf10249a11a5200b2857f9cca9bcab82668cdcc7e9d555a291a8a1c56bd1d", size = 135390, upload-time = "2026-11-28T15:07:34.356Z" },
+    { url = "https://files.pythonhosted.org/packages/bd/58/6a862673e21215c5a178aed7a549228989774865f124105be824ce463840/hexastack_core-0.14.2-py3-none-any.whl", hash = "sha256:a2692b91acf6bea929c534dacbc50d261a31b54e0258cf389eed4b080ec5d9a2", size = 135394, upload-time = "2026-12-15T20:34:41.152Z" },
 ]
 
 [[package]]
 name = "hexastack-cqrs"
-version = "0.13.0"
+version = "0.14.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "hexastack-core" },
     { name = "stamina" },
     { name = "tenacity" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/41/ef/7c95817004cfd3e92e864890c1e74762b6d3fea362bcc525a03c8595fd53/hexastack_cqrs-0.13.0.tar.gz", hash = "sha256:aea7819c8bf9c1ebdc41558e865adba1af6a1ded1a3e8350114266c4652af3f7", size = 32466, upload-time = "2026-11-28T15:07:49.284Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/1a/db/559ac4962e0594118339063b3d05126ad3b8b77f48a2949b1b96281ba292/hexastack_cqrs-0.14.2.tar.gz", hash = "sha256:fd03e01b8b81f6463a717ec1d964c09f0a342e37c1dbff57c89f103b981a1509", size = 32450, upload-time = "2026-12-15T20:34:59.261Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/3f/0a/539603c6f368392770b1353c4f1ca8bd2a6bfa0bb67259a776044b530c3e/hexastack_cqrs-0.13.0-py3-none-any.whl", hash = "sha256:2f99537135b64d8fbd7505a18f6fe8f28711c6d634582645fe1f7c66f72a9101", size = 51490, upload-time = "2026-11-28T15:07:35.423Z" },
+    { url = "https://files.pythonhosted.org/packages/32/c9/52844fefe105cbc69b4a41996a0bb89a845bbf4976948a1a10890435886e/hexastack_cqrs-0.14.2-py3-none-any.whl", hash = "sha256:dc226d4999279c97c5df38e4caad1a6137cceaeb1b77731aaf0a58b2351a8efb", size = 51493, upload-time = "2026-12-15T20:34:42.245Z" },
 ]
 
 [[package]]
@@ -1244,14 +1244,14 @@ db = [
 
 [[package]]
 name = "hexastack-logging"
-version = "0.13.0"
+version = "0.14.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "hexastack-core" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/b7/f8/00816cf03f04d7696869b0dbe4518e580c0ff7a523ef9ed143972a45ab0b/hexastack_logging-0.13.0.tar.gz", hash = "sha256:adf19fa74d8277d9e1fc29c8f9450e6c7b5e49f902997a71a0abf272e1f31946", size = 17605, upload-time = "2026-11-28T15:07:53.395Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/6b/89/539922943cfd92bf6e3e6e20ab61b0bb4f071a60bf894c67032cbc1b9b15/hexastack_logging-0.14.2.tar.gz", hash = "sha256:ed045fe1159c3ce1a323bcde9fb54a3c982454fa121137d9981dac134fa062e2", size = 17608, upload-time = "2026-12-15T20:35:04.858Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/89/98/8b3d40d4e831af7a5ecf9a40b7405b153578cfbc52bf524e35a69c45caff/hexastack_logging-0.13.0-py3-none-any.whl", hash = "sha256:eac990afd05d9c1af6e66e559eefebc56405c1dbb260e6730d2a3241726016b2", size = 25873, upload-time = "2026-11-28T15:07:42.124Z" },
+    { url = "https://files.pythonhosted.org/packages/cd/70/ab3b27922dd6cedf584a676444f6eaeddc863c2916ee17cf2e54e0d6efec/hexastack_logging-0.14.2-py3-none-any.whl", hash = "sha256:b363644c54def7206f01dd5b4966f454fbe820279dd37e085aac72e1bac68e65", size = 25878, upload-time = "2026-12-15T20:34:50.283Z" },
 ]
 
 [package.optional-dependencies]
@@ -1297,7 +1297,7 @@ dev = [
 
 [package.metadata]
 requires-dist = [
-    { name = "hexastack", extras = ["cli", "db", "fastapi", "qual", "sentry", "ui"], specifier = ">=0.13.0" },
+    { name = "hexastack", extras = ["cli", "db", "fastapi", "qual", "sentry", "ui"], specifier = ">=0.14.2" },
     { name = "pydantic-settings", specifier = ">=2.0.0" },
 ]
 
