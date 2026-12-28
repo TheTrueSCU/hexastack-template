@@ -6,8 +6,12 @@ readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
     "hexastack[cli,db,fastapi,qual,sentry,ui]>=0.18.0",
+    "meteorjson[orjson]>=3.13.0,<4",
     "pydantic-settings>=2.0.0",
 ]
+
+[tool.uv]
+exclude-dependencies = ["orjson"]
 
 [project.scripts]
 hexastack-template = "hexastack_template.entrypoint:main"
