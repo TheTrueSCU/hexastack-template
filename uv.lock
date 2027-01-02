@@ -1090,16 +1090,16 @@ wheels = [
 
 [[package]]
 name = "hexastack"
-version = "0.18.0"
+version = "0.19.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "hexastack-core" },
     { name = "hexastack-cqrs" },
     { name = "hexastack-logging" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/42/7c/4d1e25c271b456c7b9fcd6dfb59e7577197ccb6b1481fb51cfddc28bd573/hexastack-0.18.0.tar.gz", hash = "sha256:e94feae448a91c4fadcd5a7b5c756cb3e9c102bf96d7fdc33e5586028d24874a", size = 49496, upload-time = "2026-12-27T09:00:01.199Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/25/2d/d4b4b38ac03482502c23d3cbc60c2bc24e4c5aafd2af59172eab59fa4896/hexastack-0.19.0.tar.gz", hash = "sha256:37c8d939d508066cefdd04cef5e497bc196a0384b58a734bf465d1c153c30d53", size = 49489, upload-time = "2027-01-02T04:19:07.443Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/2a/58/421fb896bf32281f78f11e463c3dbf0b201382a8895030a7ff37c1ab34c9/hexastack-0.18.0-py3-none-any.whl", hash = "sha256:4ff2ccaa2f2e0662a3ffa4f71b30af89d705cc6cce2f1641bca8be11cb368fd0", size = 67765, upload-time = "2026-12-27T08:59:44.647Z" },
+    { url = "https://files.pythonhosted.org/packages/dc/c0/3d4c5c5dd761470abac4cc301478084745d1e58b5407e51feb2b8900f160/hexastack-0.19.0-py3-none-any.whl", hash = "sha256:c758c09089bb0787ce1add52251fa8d1321a253646b1c23fe61b9c8ca8519078", size = 67765, upload-time = "2027-01-02T04:18:52.633Z" },
 ]
 
 [package.optional-dependencies]
@@ -1301,7 +1301,7 @@ dev = [
 
 [package.metadata]
 requires-dist = [
-    { name = "hexastack", extras = ["cli", "db", "fastapi", "qual", "sentry", "ui"], specifier = ">=0.18.0" },
+    { name = "hexastack", extras = ["cli", "db", "fastapi", "qual", "sentry", "ui"], specifier = ">=0.19.0" },
     { name = "meteorjson", extras = ["orjson"], specifier = ">=3.13.0,<4" },
     { name = "pydantic-settings", specifier = ">=2.0.0" },
 ]
